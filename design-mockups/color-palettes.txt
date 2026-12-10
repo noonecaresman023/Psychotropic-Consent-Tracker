@@ -1,0 +1,29 @@
+Primary colors
+- Primary: #899B70
+- Primary Dark: #65764F
+- Primary Light: #E8EDDF
+- Primary Soft: #F3F6EE
+Background colors
+- Page Background: #F7F8F5
+- Card Background: #FFFFFF
+- Disabled Background: #F3F4F6
+Text colors
+- Primary Text: #272D29
+- Secondary Text: #6B7280
+- Muted Text: #9CA3AF
+- White Text: #FFFFFF
+Border colors
+- Default Border: #D1D5DB
+- Light Border: #E5E7EB
+- Focused Border: #65764F
+Status colors
+- Success Text: #386641
+- Success Background: #E5F0DF
+- Warning Text: #92400E
+- Warning Background: #FEF3C7
+- Error Text: #B91C1C
+- Error Background: #FEE2E2
+- Information Text: #1D4ED8
+- Information Background: #DBEAFE
+- Neutral Text: #4B5563
+- Neutral Background: #F3F4F6

@@ -1,0 +1,36 @@
+{
+  "name": "psychotropic-consent-tracker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "lint": "oxlint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/noonecaresman023/Psychotropic-Consent-Tracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/noonecaresman023/Psychotropic-Consent-Tracker/issues"
+  },
+  "homepage": "https://github.com/noonecaresman023/Psychotropic-Consent-Tracker#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "pug": "^3.0.4"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "oxlint": "^1.97.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
